@@ -6,7 +6,7 @@ I build database-backed web applications, APIs and LLM-powered workflows. My foc
 
 **Open to full-time backend, full-stack and AI application engineering roles.** Remote from India preferred; open to Hyderabad hybrid/onsite opportunities. Available to join immediately.
 
-[Email](mailto:atinsharma24@gmail.com)
+[Portfolio](https://atinsharma.vercel.app/) · [Email](mailto:atinsharma24@gmail.com)
 
 ## Experience
 
@@ -28,6 +28,31 @@ I build database-backed web applications, APIs and LLM-powered workflows. My foc
 - Owned GitHub Actions and Vercel CI/CD with per-PR automated tests and staged, approval-gated production releases; reduced deployment cycle time by 30%.
 
 ## Selected projects
+
+### [Bangkok Site Feasibility — Geospatial & 3D Planning](https://github.com/atinsharma24/bangkok-site-feasibility) · [Live demo](https://bangkok-site-feasibility.vercel.app/)
+
+An interactive browser-based tool for early-stage architectural feasibility on an illustrative Bangkok parcel. I directed AI-assisted domain research, implementation and independent engineering review.
+
+- **Geometry and GIS:** local metric projection, millimetre-grid polygon clipping, height-dependent envelopes and editable frontage constraints.
+- **Design comparison:** broad and stepped massing concepts independently checked against modeled rules; real context from 3,685 buildings and 2,123 road segments.
+- **Performance and verification:** earlier M4 stress benchmark reduced envelope p95 from 188.7 ms to 11.0 ms; the deployed release passed 249 automated and 9 Chrome tests.
+
+**Stack:** React, TypeScript, Vite, MapLibre, Terra Draw, Web Workers.
+
+*Scope: conditional concept screening, not verified zoning, a surveyed parcel or permit approval.*
+
+### [ParikshaHub — Event-driven Examination Platform](https://github.com/atinsharma24/algohire-parikshahub) · Verified local release
+
+A scaled-down examination and result-serving system with separate admissions, credentials, assessment and publication workflows.
+
+- **Reliable asynchronous processing:** durable jobs, worker leases, transactional outbox/inbox and RabbitMQ messaging.
+- **Independent result serving:** immutable published snapshots remain available during assessment outages; resumable scanning, versioned scoring and timed publication.
+- **Verification:** 473,732 verified result requests with zero observed errors on a synthetic local benchmark. Evidence includes crash recovery and publication-barrier checks.
+
+**Stack:** TypeScript, Node.js, PostgreSQL, RabbitMQ, Redis, Docker Compose.
+
+*Benchmark uses a small synthetic cohort on a shared local host, not production capacity; live deployment was waived.*
+
 
 ### [Nimbus — RAG Document Workspace](https://github.com/atinsharma24/nimbus) · In progress
 
