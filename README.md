@@ -18,7 +18,7 @@ I build database-backed web applications, APIs and LLM-powered workflows. My foc
 - Owned production debugging, deployment and release; used Claude Code and Codex to accelerate implementation while directing architecture and integration decisions across the full application stack.
 
 **OpenBiz Software India Pvt Ltd — Software Developer, Full-time**  
-*January–June 2026 · Remote / Bangalore*
+*August 2025–June 2026 · Remote / Bangalore*
 
 - Built a TypeScript MERN platform serving 1,000+ active users; implemented frontend and backend features with React, Node.js, PostgreSQL/Supabase and MongoDB data workflows.
 - Built VyaparGPT, a WhatsApp-native AI assistant piloted with 40+ SMBs: handled HMAC-SHA256 webhook validation, expiring session context, LLM dispatch and response delivery.
@@ -26,9 +26,6 @@ I build database-backed web applications, APIs and LLM-powered workflows. My foc
 - Reduced API latency by 40% by fixing PostgreSQL N+1 queries with JOIN rewrites, composite indexes and TTL caching; debugged performance issues on critical endpoints.
 - Built Razorpay subscription billing with HMAC-SHA256-verified, idempotent webhooks to maintain consistent payment state.
 - Owned GitHub Actions and Vercel CI/CD with per-PR automated tests and staged, approval-gated production releases; reduced deployment cycle time by 30%.
-
-**OpenBiz Software India Pvt Ltd — Software Engineer Intern**  
-*August–December 2025*
 
 ## Selected projects
 
